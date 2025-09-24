@@ -1,0 +1,20 @@
+{
+    "name": "yourname/product-catalog-api",
+    "description": "Simple RESTful API for a product catalog",
+    "require": {
+        "php": ">=7.4"
+    },
+    "require-dev": {
+        "phpstan/phpstan": "^1.11",
+        "squizlabs/php_codesniffer": "^3.9"
+    },
+    "autoload": {
+        "psr-4": {
+            "App\\": "./"
+        }
+    },
+    "scripts": {
+        "lint": "phpcs --standard=PSR12 .",
+        "analyze": "phpstan analyze --level=5 ."
+    }
+}
